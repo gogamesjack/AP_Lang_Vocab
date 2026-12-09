@@ -1,3 +1,18 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Unit Circle — Spellwell</title><link rel="stylesheet" href="style.css"></head>
-<body><div class="shell"><header class="top"><a class="brand" href="index.html"><span class="mark">✳</span><span>spellwell</span></a><div class="course">Math study</div></header><main class="panel study-page"><div class="study-heading"><h1>Unit circle</h1><p>Enter any angle from −2π to 2π. See all six trig values at once.</p></div><div class="study-controls"><label for="angle">Angle</label><input id="angle" class="study-input" value="π/4" inputmode="text" aria-describedby="angle-help"><button id="show-angle" class="btn primary" type="button">Show angle</button></div><div class="circle-layout"><svg class="unit-circle" id="circle" viewBox="0 0 400 400" role="img" aria-label="Unit circle visualization"><line class="axis" x1="30" y1="200" x2="370" y2="200"/><line class="axis" x1="200" y1="30" x2="200" y2="370"/><circle class="circle-line" cx="200" cy="200" r="145"/><line id="radius" class="radius-line" x1="200" y1="200" x2="302.5" y2="97.5"/><circle id="point" class="point" cx="302.5" cy="97.5" r="6"/><text class="circle-text" x="365" y="192">x</text><text class="circle-text" x="207" y="42">y</text><text id="svg-angle" class="circle-text" x="200" y="385" text-anchor="middle">π/4</text></svg><div><div class="value-grid" id="values"></div><p id="angle-help" class="angle-note">Try: <b>−2π</b>, <b>−3π/4</b>, <b>π/6</b>, <b>1.2</b>, or <b>2pi</b>.</p></div></div></main></div><script src="unit-circle.js"></script></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f5f5f0">
+  <title>Unit circle test — Spellwell</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-test="unit-circle">
+  <div class="shell">
+    <header class="top"><a class="brand" href="index.html"><span class="mark">✳</span><span>spellwell</span></a><div class="course">Math speed tests</div></header>
+    <main id="math-test" class="panel study-page"><noscript>Enable JavaScript to take this test.</noscript></main>
+  </div>
+  <script src="math-questions.js"></script>
+  <script src="math-test.js"></script>
+</body>
+</html>

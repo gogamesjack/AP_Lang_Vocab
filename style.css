@@ -574,6 +574,36 @@ h1 {
   .formula-list { columns: 1 }
 }
 
+.test-intro { max-width: 570px; margin: auto; text-align: center; line-height: 1.65 }
+.test-intro p, .test-history { color: #59675f; font-size: 14px }
+.test-intro .btn { margin: 12px 0 }
+.test-history { text-align: center; margin: 22px 0; line-height: 1.7 }
+.test-history strong { color: var(--green) }
+kbd { padding: 2px 6px; border: 1px solid #ccd7ce; border-radius: 5px; background: #f7f9f6 }
+.test-toolbar { display: flex; gap: 12px; justify-content: space-between; align-items: center; margin-bottom: 24px }
+.test-toolbar h1 { font-size: clamp(24px, 5vw, 34px) }
+.test-toolbar a { white-space: nowrap }
+.test-card { border: 1px solid var(--line); border-radius: 18px; background: #f8faf7; padding: clamp(18px, 4vw, 32px); text-align: center }
+.test-expression { font-family: Georgia, serif; font-size: clamp(23px, 4.5vw, 34px); line-height: 1.5; margin: 22px 0; overflow-wrap: anywhere }
+.test-expression:focus, #result-heading:focus { outline: none }
+.test-card .answer-option { display: flex; gap: 12px; align-items: center; min-height: 58px; font-size: clamp(17px, 3vw, 22px); text-align: left; overflow-wrap: anywhere }
+.choice-number { flex: 0 0 26px; height: 26px; display: grid; place-items: center; background: var(--pale); border-radius: 7px; color: var(--green); font: 700 12px system-ui }
+.test-footer { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 18px }
+.test-footer > span { flex: 1 1 180px; font-size: 12px; color: #59675f }
+.test-stats { display: flex; justify-content: center; gap: 48px; margin: 28px 0; text-align: center }
+.test-stats small { display: block; color: #59675f; margin-bottom: 8px }
+.test-stats strong { font-size: 30px; font-variant-numeric: tabular-nums }
+.test-review { border-top: 1px solid var(--line); padding-top: 20px; margin-top: 25px }
+.test-review summary { cursor: pointer; font-weight: 700; color: var(--green) }
+.test-review ol { padding-left: 28px }
+.test-review li { margin: 12px 0; padding: 14px; border-radius: 10px; background: #f5f9f5; overflow-wrap: anywhere }
+.test-review li.review-incorrect { background: #fff4f3 }
+.test-review p { margin: 6px 0 0; font-size: 14px }
+.test-review .review-correct p:first-of-type { color: var(--green) }
+.test-review .review-incorrect p:first-of-type { color: var(--red) }
+.actions a { text-decoration: none }
+button:focus-visible, a:focus-visible, summary:focus-visible { outline: 3px solid #287956; outline-offset: 3px }
+
 @media(prefers-reduced-motion:reduce) {
 
   *,
